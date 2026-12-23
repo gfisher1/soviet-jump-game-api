@@ -14,7 +14,8 @@ Ships as a BepInEx 5 plugin (`SjgApi.dll`, GUID `games.gfi.sjg.api`).
 | `SjgApi.Game` | typed accessors for round, wall, players, characters, maps, menu, network |
 | `SjgApi.Events` | subscribe to game events, or publish your own |
 | `SjgApi.Content` | register characters, maps, abilities, game modes |
-| `SjgApi.Reflection` | helpers for the game's private members |
+| `SjgApi.Assets` | load AssetBundles (characters, maps, art) |
+| `ReflectionHelper` | helpers for the game's private members |
 | `SjgMod` | base class for mods (lifecycle hooks) |
 
 ## Writing a mod

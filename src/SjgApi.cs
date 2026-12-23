@@ -21,13 +21,14 @@ namespace Sjg.Api
     ///   SjgApi.Game      - typed accessors for the live game state
     ///   SjgApi.Events    - subscribe to game lifecycle events
     ///   SjgApi.Content   - register characters, maps, abilities and game modes
+    ///   SjgApi.Assets    - load AssetBundles
     /// </summary>
     [BepInPlugin(PluginGuid, PluginName, PluginVersion)]
     public class SjgApiPlugin : BaseUnityPlugin
     {
         public const string PluginGuid = "games.gfi.sjg.api";
         public const string PluginName = "Soviet Jump Game API";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.1.0";
 
         /// <summary>API contract version. Mods can require a minimum.</summary>
         public const int ApiVersion = 1;
@@ -47,6 +48,7 @@ namespace Sjg.Api
             SjgApi.Game = new GameApi();
             SjgApi.Events = new EventBus();
             SjgApi.Content = new ContentRegistry();
+            SjgApi.Assets = new AssetApi();
 
             _harmony = new Harmony(PluginGuid);
             _harmony.PatchAll(typeof(SjgApiPatches));
@@ -77,6 +79,7 @@ namespace Sjg.Api
         public static GameApi Game { get; internal set; }
         public static EventBus Events { get; internal set; }
         public static ContentRegistry Content { get; internal set; }
+        public static AssetApi Assets { get; internal set; }
 
         /// <summary>True once the API has finished loading.</summary>
         public static bool Ready => Plugin != null && Game != null;

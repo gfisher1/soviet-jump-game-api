@@ -11,7 +11,8 @@ package, and it is the only thing that patches the game's core.
   players, characters/skins, maps, menu, networking).
 - **`SjgApi.Events`** — subscribe to game events, or publish your own so mods can talk.
 - **`SjgApi.Content`** — register characters, maps, abilities and game modes.
-- **`SjgApi.Reflection`** — helpers for the game's private members.
+- **`SjgApi.Assets`** — load AssetBundles (characters, maps, art).
+- **`ReflectionHelper`** — helpers for the game's private members.
 
 ## Writing a mod
 

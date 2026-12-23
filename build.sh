@@ -18,6 +18,7 @@ mkdir -p "$out_dir"
 refs=(
   "$bepinex/BepInEx.dll" "$bepinex/0Harmony.dll"
   "$managed/UnityEngine.dll" "$managed/UnityEngine.CoreModule.dll"
+  "$managed/UnityEngine.AssetBundleModule.dll"
   "$managed/Scripts.dll" "$managed/bolt.dll" "$managed/bolt.user.dll"
   "$managed/udpkit.common.dll" "$managed/PlayFab.dll" "$managed/netstandard.dll"
   "$managed/Facepunch.Steamworks.Win64.dll" "$managed/Newtonsoft.Json.dll"
