@@ -51,7 +51,6 @@ abstractions — so a future game change only needs the API updated once.
 
 - [`soviet-jump-game-auth`](https://github.com/gfisher1/soviet-jump-game-auth) — auth bypass / offline play
 - [`soviet-jump-game-server-connect`](https://github.com/gfisher1/soviet-jump-game-server-connect) — connect to a self-hosted server
-- [`REDACTED`](https://REDACTED/gfisher/REDACTED) — companion project
 - [`soviet-jump-game-modding`](https://github.com/gfisher1/soviet-jump-game-modding) — how to make mods
 
 ## License
