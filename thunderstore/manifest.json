@@ -1,0 +1,9 @@
+{
+  "name": "SJG_API",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/gfisher1/soviet-jump-game-api",
+  "description": "Shared mod API for Soviet Jump Game. Required by every SJG mod.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
